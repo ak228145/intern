@@ -1,0 +1,14 @@
+@"
+node_modules/
+client/node_modules/
+server/node_modules/
+.env
+client/.env
+server/.env
+dist/
+client/dist/
+.vite/
+"@ | Out-File -FilePath .gitignore -Encoding utf8
+
+git add .
+git commit -m "Add project files and gitignore"
